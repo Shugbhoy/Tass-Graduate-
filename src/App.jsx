@@ -666,7 +666,7 @@ function CoachModule(){
     setMessages(newMsgs); setLoading(true);
     try{
       const res=await fetch("/api/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({
-        model:"claude-sonnet-4-5-20250929",max_tokens:1000,
+        model:"claude-haiku-5-5",max_tokens:1000,
         system:`You are the TASS Graduate Apprenticeship Coach — a direct, expert careers coach helping young people (16–29) and career changers in Scotland navigate Graduate Apprenticeships.
 
 Your approach:
